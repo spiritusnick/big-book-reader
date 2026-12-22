@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Personal notes and backups
+notes/
+*backup*
+
+node_modules/
+.vercel/
+*.log
+.DS_Store
+.idea/
+.vscode/
+.claude/

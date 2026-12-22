@@ -1,0 +1,1 @@
+{"name": "Big Book reader", "short_name": "Big Book", "start_url": "/bigbook", "scope": "/bigbook", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1c3f94", "icons": [{"src": "/bigbook/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/bigbook/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
